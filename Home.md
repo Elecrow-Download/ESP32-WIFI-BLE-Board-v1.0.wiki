@@ -1,32 +1,55 @@
 ESP-WROOM-32 is a powerful,generic Wi-Fi+BT+BLE MCU module that targets a wide variety of applications,ranging from low-power sensor networks to the most demanding tasks,such as voice encoding,music streaming and MP3 decoding.
+
 The development board breaks out all the module's pins to 0.1" headers and provides a CP2102 USB-TTL serial adapter,programming and reset buttons,and a power regulator to supply the ESP-WROOM-32 with a stable 3.3V. Espressif doubled-down on the CPU resources for  ESP-WROOM-32 with a dual core,running at 160MHz and tons more pins and peripherals.
+
 The integration of Bluetooth ,Bluetooth LE and Wi-Fi ensures that a wide range of application can be targeted,and that the module is future proof:using Wi-Fi allows a large physical range and direct connection to the internet through a Wi-Fi router ,while using Bluetooth allows the user to conveniently connect to the phone or broadcast low energy beacons for its detection.The sleep current of the ESP32 chip is less than 5µA,making it suitable for battery powered and wearable electronics applications.ESP-WROOM-32 supports data rates of up to 150Mbps,and 22 dBm output power at the PA to ensure the widest physical range.As such the chip does offer industry-leading specifications and the best performance for electronic integration,range,power consumption,and connectivity.
 
 ![1](https://www.elecrow.com/wiki/images/thumb/7/73/Esp32_0.jpg/400px-Esp32_0.jpg)
 
 Features:
+
 Support SD card, UART, SPI, SDIO, I2C, LED PWM, Motor PWM,I2S, I2C, IRUSB-UART
+
 Integrated 802.11 BGN WiFi transceiver and dual-mode Bluetooth (classic and BLE).
+
 Hardware accelerated encryption (AES, SHA2, ECC, RSA-4096)
+
 Integrated LiPo Battery Charger.
+
 10-electrode capacitive touch support
+
 Up to 240MHz clock frequency and 520kB internal SRAM
+
 Support Station/SoftAP/SoftAP+Station/P2P
+
 Support WPA/WPA2/WPA2-Enterprise/WPS
+
 Support AES/RSA/ECC/SHA
+
 Include bridge, reset- and boot-mode buttons, LDO regulator and a micro-USB connector.
 
 Specification:
+
 FCC/CE/IC/TELEC/KCC/SRRC/NCC
+
 Wi-Fi : 802.11 b/g/n/e/i (802.11n up to 150 Mbps)
+
 A-	MPDU and A-MSDU aggregation and 0.4 _s guard interval support
+
 Frequency range : 2.4 ~ 2.5 GHz
+
 Bluetooth : v4.2 BR/EDR and BLE specification
+
 Radio : NZIF receiver with -98 dBm sensitivity, Class-1, class-2 and class-3 transmitter
+
 Audio : CVSD and SBC
+
 On-board clock : 40 MHz crystal
+
 Operating voltage : 2.2 ~ 3.6V
+
 Operating current : Average: 80 mA
+
 Operating temperature range : -40°C ~ 85°C
 
 Interface Function:
@@ -34,21 +57,30 @@ Interface Function:
 ![2](https://www.elecrow.com/wiki/images/thumb/3/36/Esp321.jpg/800px-Esp321.jpg)
 
 EN Reset button.Pressing this button resets the system.
-BOOT Download button.Holding down the Boot button and pressing the EN button initiates the fireware download mode.Then users can download fireware through the serial port .
+
+BOOT Download button.Holding down the Boot button and pressing the EN button initiates the fireware download mode.Then 
+users can download fireware through the serial port .
+
 USB USB interface.It functions as the power supply for the board and the communication interface between PC and ESP-WROOM-32.
+
 I/O Most of the pins on the ESP-WROOM-32 are led out to the pin headers on the board.Users can program ESP-32 to enable multiple functions such as PWM,ADC,DAC,I2C,I2S,SPI,etc.
 
 Usage:
+
 Installing the ESP32 Arduino Core
+
 This tutorial covers setting up the ESP32 with Arduino IDE,and documents a few simple example sketches to help make your WiFi/BLE microcontroller work.
 
 Download the CoreP:
+
 Espressif's official ESP32 Arduino core is hosted here.To install the ESP32 board definitions,you will need download the contents of the esp32-arduino repository,and place them in a "hardware/espressif/esp32" directory in your Arduino sketchbook directory. First, you need to Create new folder espreesif/esp32, then Download Espressif's official ESP32 Arduino core on hereand unzip it, copy those files to espreesif/esp32 directory.
 
 ![3](https://www.elecrow.com/wiki/images/thumb/e/ed/Esp3258.jpg/600px-Esp3258.jpg)
 
 Copy "espreeif" folder to hardware directory. On windows, that may be C:/program Files/Arduino/hardware , and on Mac that may be /Applications/Arduino.app/Contents/Java/hardware
+
 Install the Xtensa and ESP32 Tools
+
 To compile code for the ESP32, you need the Xtensa GNU compiler collection (GCC) installed on your machine. Windows users can run  Esp322.jpgget.exe, found in the “esp32/tools” folder. Mac and Linux users should run the tools/get.py python script to download the tools. Using a terminal, navigate to the esp32/tools folder. Then type:
 
 python get.py
